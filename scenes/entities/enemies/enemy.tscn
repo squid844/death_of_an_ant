@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cpbgd3tbjofcx"]
+
+[node name="Enemy" type="CharacterBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
