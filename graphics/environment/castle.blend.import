@@ -4,11 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dwjrrhoj6ltyx"
-valid=false
+path="res://.godot/imported/castle.blend-e30e73426b2e75678218e6afd023e745.scn"
 
 [deps]
 
 source_file="res://graphics/environment/castle.blend"
+dest_files=["res://.godot/imported/castle.blend-e30e73426b2e75678218e6afd023e745.scn"]
 
 [params]
 

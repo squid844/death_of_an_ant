@@ -1,5 +1,18 @@
-[gd_scene format=3 uid="uid://cpbgd3tbjofcx"]
+[gd_scene load_steps=2 format=3 uid="uid://cpbgd3tbjofcx"]
+
+[ext_resource type="Script" uid="uid://c6f0nlnmks7w1" path="res://scenes/entities/enemies/enemy.gd" id="1_yfmsl"]
 
 [node name="Enemy" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 15
+script = ExtResource("1_yfmsl")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+
+[node name="Timers" type="Node" parent="."]
+
+[node name="AttackTimer" type="Timer" parent="Timers"]
+wait_time = 5.0
+autostart = true

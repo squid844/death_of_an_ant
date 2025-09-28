@@ -4,11 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://daovb46045rrx"
-valid=false
+path="res://.godot/imported/overworld_environment.blend-06206223de6b0f41b0f47bd4d7f13859.scn"
 
 [deps]
 
 source_file="res://graphics/environment/overworld_environment.blend"
+dest_files=["res://.godot/imported/overworld_environment.blend-06206223de6b0f41b0f47bd4d7f13859.scn"]
 
 [params]
 

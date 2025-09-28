@@ -31,6 +31,7 @@ size = Vector3(2, 2, 0.5)
 size = Vector3(2, 2, 0.5)
 
 [node name="level" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.297352)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
@@ -43,14 +44,15 @@ environment = SubResource("Environment_bovvr")
 [node name="Entities" type="Node3D" parent="."]
 
 [node name="player" parent="Entities" instance=ExtResource("1_377w7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146181, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.68379, 0.146181, 14.456284)
 
 [node name="Boss" parent="Entities" instance=ExtResource("2_bovvr")]
-transform = Transform3D(0.100431, 0, -0.994944, 0, 1, 0, 0.994944, 0, 0.100431, 5.85122, 0, 0)
+transform = Transform3D(-0.12862253, 0, -0.9916936, 0, 1, 0, 0.9916936, 0, -0.12862253, 17.221148, 0, -17.079588)
 
 [node name="Environment" type="Node3D" parent="."]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Environment"]
+collision_mask = 0
 
 [node name="CSGMesh3D" type="CSGMesh3D" parent="Environment/StaticBody3D"]
 mesh = SubResource("BoxMesh_377w7")

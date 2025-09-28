@@ -12,7 +12,7 @@ config_version=5
 
 config/name="death of an ant"
 run/main_scene="uid://b2u4ignvvtjbx"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://graphics/icon.png"
 
 [display]
